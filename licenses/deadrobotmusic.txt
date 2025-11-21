@@ -1,0 +1,103 @@
+Pack downloaded from Freesound
+----------------------------------------
+
+"Ambient Sounds/Pads"
+
+This Pack of sounds contains sounds by the following user:
+ - deadrobotmusic ( https://freesound.org/people/deadrobotmusic/ )
+
+You can find this pack online at: https://freesound.org/people/deadrobotmusic/packs/32131/
+
+
+Licenses in this Pack (see below for individual sound licenses)
+---------------------------------------------------------------
+
+Creative Commons 0: http://creativecommons.org/publicdomain/zero/1.0/
+
+
+Sounds in this Pack
+-------------------
+
+  * 808032__deadrobotmusic__ambient-f-sharp-minor-ethereal-choir-pad-1.wav.wav
+    * url: https://freesound.org/s/808032/
+    * license: Creative Commons 0
+  * 703138__deadrobotmusic__ambient-piano-guitar-texture-g-sharp.wav.wav
+    * url: https://freesound.org/s/703138/
+    * license: Creative Commons 0
+  * 703137__deadrobotmusic__ambient-piano-guitar-texture-e.wav.wav
+    * url: https://freesound.org/s/703137/
+    * license: Creative Commons 0
+  * 687088__deadrobotmusic__water-texture-pad-tuning-c-1.wav.wav
+    * url: https://freesound.org/s/687088/
+    * license: Creative Commons 0
+  * 687085__deadrobotmusic__river-texture-pad-c-1.wav.wav
+    * url: https://freesound.org/s/687085/
+    * license: Creative Commons 0
+  * 687078__deadrobotmusic__forest-texture-pad-tuning-c-2.wav.wav
+    * url: https://freesound.org/s/687078/
+    * license: Creative Commons 0
+  * 687074__deadrobotmusic__forest-texture-pad-tuning-c-1.wav.wav
+    * url: https://freesound.org/s/687074/
+    * license: Creative Commons 0
+  * 664151__deadrobotmusic__ambient-cute-bell-texture-90bpm-f-sharp-minor.wav.wav
+    * url: https://freesound.org/s/664151/
+    * license: Creative Commons 0
+  * 664150__deadrobotmusic__ambient-cinematic-texture-90bpm-f-sharp-minor.wav.wav
+    * url: https://freesound.org/s/664150/
+    * license: Creative Commons 0
+  * 629042__deadrobotmusic__generative-ambient-sine-bells-100bpm-d-sharp-major.wav.wav
+    * url: https://freesound.org/s/629042/
+    * license: Creative Commons 0
+  * 614447__deadrobotmusic__lil-magical-texture-c-sharp-major.wav.wav
+    * url: https://freesound.org/s/614447/
+    * license: Creative Commons 0
+  * 614375__deadrobotmusic__scrubbing-piano-g-minor.wav.wav
+    * url: https://freesound.org/s/614375/
+    * license: Creative Commons 0
+  * 588181__deadrobotmusic__remove-control-pad-f-major.wav.wav
+    * url: https://freesound.org/s/588181/
+    * license: Creative Commons 0
+  * 586275__deadrobotmusic__autotuned-glitchy-windchimes-1-f-sharp-minor.wav.wav
+    * url: https://freesound.org/s/586275/
+    * license: Creative Commons 0
+  * 575035__deadrobotmusic__blurred-piano-atmosphere-g-sharp-minor.wav.wav
+    * url: https://freesound.org/s/575035/
+    * license: Creative Commons 0
+  * 574337__deadrobotmusic__vocal-pad-140bpm-f-sharp-minor.wav.wav
+    * url: https://freesound.org/s/574337/
+    * license: Creative Commons 0
+  * 572896__deadrobotmusic__contaminated-slow-b-minor.wav.wav
+    * url: https://freesound.org/s/572896/
+    * license: Creative Commons 0
+  * 572779__deadrobotmusic__dancing-alone-slow-b-minor.wav.wav
+    * url: https://freesound.org/s/572779/
+    * license: Creative Commons 0
+  * 572778__deadrobotmusic__fubfmf-slow-f-sharp-minor.wav.wav
+    * url: https://freesound.org/s/572778/
+    * license: Creative Commons 0
+  * 572580__deadrobotmusic__reverb-guitar-atmosphere-f-minor.wav.wav
+    * url: https://freesound.org/s/572580/
+    * license: Creative Commons 0
+  * 572579__deadrobotmusic__reverse-atmosphere-f-minor-1.wav.wav
+    * url: https://freesound.org/s/572579/
+    * license: Creative Commons 0
+  * 572578__deadrobotmusic__reverby-guitar-atmosphere-b-min.wav.wav
+    * url: https://freesound.org/s/572578/
+    * license: Creative Commons 0
+  * 572576__deadrobotmusic__reverse-atmosphere-f-minor-2.wav.wav
+    * url: https://freesound.org/s/572576/
+    * license: Creative Commons 0
+  * 572573__deadrobotmusic__lfo-voice-d-min.wav.wav
+    * url: https://freesound.org/s/572573/
+    * license: Creative Commons 0
+  * 572572__deadrobotmusic__moody-atmosphere-d-sharp-min.wav.wav
+    * url: https://freesound.org/s/572572/
+    * license: Creative Commons 0
+  * 572565__deadrobotmusic__beautiful-atmosphere-pad-d-minor.wav.wav
+    * url: https://freesound.org/s/572565/
+    * license: Creative Commons 0
+  * 570867__deadrobotmusic__ambient-vocal-atmosphere-d-minor.wav.wav
+    * url: https://freesound.org/s/570867/
+    * license: Creative Commons 0
+
+
