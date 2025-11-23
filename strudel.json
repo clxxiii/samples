@@ -2,5 +2,8 @@
   "_base": "https://raw.githubusercontent.com/clxxiii/samples/main/",
   "yea": "yea/yea.wav",
   "woo": "woo/woo.wav",
-  "bellpad": "pad/bellpad/01_fsharp.wav"
+  "clxpad": [
+    "pad/01_fsM_bells.wav",
+    "02_dsm_atmos.wav"
+  ]
 }
